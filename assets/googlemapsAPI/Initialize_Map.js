@@ -8,7 +8,7 @@ function Initialize_Map() {
   const map = new google.maps.Map(document.getElementById("map"), {
     zoom: 11,
     center,
-    mapId: "c81e60aadf73556dfcda8ab5",
+    mapId: "GOOGLE_MAP_ID",
   });
   for (const property of properties) {
     const advancedMarkerElement = new google.maps.AdvancedMarkerElement({
